@@ -1,10 +1,10 @@
 {
   "stats": {
     "totalEnters": 3492,
-    "totalLeaves": 1235,
+    "totalLeaves": 1236,
     "uniqueSessions": 3470,
     "todayEnters": 1,
-    "todayLeaves": 0,
+    "todayLeaves": 1,
     "todayDate": "2026-11-28",
     "accountsTotal": 0,
     "uniqueDevices": 2294,
@@ -31,13 +31,13 @@
   "sessions": {
     "s_t8mpdqd409mx0rrpq6": {
       "firstSeen": "2026-11-28T18:54:30.569Z",
-      "lastSeen": "2026-11-28T18:54:30.569Z",
+      "lastSeen": "2026-11-28T18:54:36.489Z",
       "path": "/",
-      "status": "online",
+      "status": "left",
       "enters": 1,
-      "leaves": 0,
-      "deviceId": "d_6ha0oi9hjw7mw4qrex6",
-      "deviceType": "desktop",
+      "leaves": 1,
+      "deviceId": "d_9u8vm1uag34mvgkeeg3",
+      "deviceType": "ipad",
       "ipMasked": "156.203.162.xxx",
       "lastEnterDate": "2026-11-28"
     },
@@ -79,6 +79,12 @@
     }
   },
   "recent": [
+    {
+      "type": "leave",
+      "sessionId": "s_t8mpdqd4…",
+      "path": "/",
+      "at": "2026-11-28T18:54:36.489Z"
+    },
     {
       "type": "enter",
       "sessionId": "s_t8mpdqd4…",
@@ -552,26 +558,20 @@
       "sessionId": "s_4tg5gu4e…",
       "path": "/",
       "at": "2026-11-13T03:41:56.693Z"
-    },
-    {
-      "type": "enter",
-      "sessionId": "s_9711ndtc…",
-      "path": "/",
-      "at": "2026-11-13T03:41:56.420Z"
     }
   ],
   "devices": {
+    "d_9u8vm1uag34mvgkeeg3": {
+      "firstSeen": "2026-10-20T10:53:05.816Z",
+      "lastSeen": "2026-11-28T18:54:36.489Z",
+      "type": "ipad",
+      "ipMasked": "156.203.162.xxx"
+    },
     "d_6ha0oi9hjw7mw4qrex6": {
       "firstSeen": "2026-11-06T08:57:38.760Z",
       "lastSeen": "2026-11-28T18:54:30.569Z",
       "type": "desktop",
       "ipMasked": "156.203.162.xxx"
-    },
-    "d_9u8vm1uag34mvgkeeg3": {
-      "firstSeen": "2026-10-20T10:53:05.816Z",
-      "lastSeen": "2026-11-25T21:37:50.442Z",
-      "type": "ipad",
-      "ipMasked": "156.203.133.xxx"
     },
     "d_hu9usayobtkmvlelc6p": {
       "firstSeen": "2026-10-23T20:09:23.844Z",
