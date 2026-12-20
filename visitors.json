@@ -1,15 +1,15 @@
 {
   "stats": {
-    "totalEnters": 3502,
+    "totalEnters": 3503,
     "totalLeaves": 1245,
-    "uniqueSessions": 3479,
-    "todayEnters": 1,
+    "uniqueSessions": 3480,
+    "todayEnters": 2,
     "todayLeaves": 0,
     "todayDate": "2026-12-20",
     "accountsTotal": 0,
-    "uniqueDevices": 2301,
+    "uniqueDevices": 2302,
     "deviceTypes": {
-      "android": 74,
+      "android": 75,
       "iphone": 68,
       "ipad": 7,
       "desktop": 2134,
@@ -29,6 +29,18 @@
     }
   },
   "sessions": {
+    "s_qgu4fam6pzimxw3pexa": {
+      "firstSeen": "2026-12-20T17:09:29.346Z",
+      "lastSeen": "2026-12-20T17:09:29.346Z",
+      "path": "/",
+      "status": "online",
+      "enters": 1,
+      "leaves": 0,
+      "deviceId": "d_f8l69orex0cmw88hoxk",
+      "deviceType": "android",
+      "ipMasked": "156.203.198.xxx",
+      "lastEnterDate": "2026-12-20"
+    },
     "s_pkq9e1hp4spmxw3pdqr": {
       "firstSeen": "2026-12-20T17:09:28.570Z",
       "lastSeen": "2026-12-20T17:09:28.570Z",
@@ -79,6 +91,12 @@
     }
   },
   "recent": [
+    {
+      "type": "enter",
+      "sessionId": "s_qgu4fam6…",
+      "path": "/",
+      "at": "2026-12-20T17:09:29.346Z"
+    },
     {
       "type": "enter",
       "sessionId": "s_pkq9e1hp…",
@@ -552,15 +570,15 @@
       "sessionId": "s_daz049ir…",
       "path": "/",
       "at": "2026-11-13T03:43:54.215Z"
-    },
-    {
-      "type": "enter",
-      "sessionId": "s_j74zfa77…",
-      "path": "/",
-      "at": "2026-11-13T03:43:53.874Z"
     }
   ],
   "devices": {
+    "d_f8l69orex0cmw88hoxk": {
+      "firstSeen": "2026-12-20T17:09:29.346Z",
+      "lastSeen": "2026-12-20T17:09:29.346Z",
+      "type": "android",
+      "ipMasked": "156.203.198.xxx"
+    },
     "d_k0gi2i6o0dmxw3pdqr": {
       "firstSeen": "2026-12-20T17:09:28.570Z",
       "lastSeen": "2026-12-20T17:09:28.570Z",
