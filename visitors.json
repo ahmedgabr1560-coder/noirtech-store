@@ -1,11 +1,11 @@
 {
   "stats": {
-    "totalEnters": 3503,
+    "totalEnters": 3504,
     "totalLeaves": 1245,
-    "uniqueSessions": 3480,
-    "todayEnters": 2,
+    "uniqueSessions": 3481,
+    "todayEnters": 1,
     "todayLeaves": 0,
-    "todayDate": "2026-12-20",
+    "todayDate": "2026-12-25",
     "accountsTotal": 0,
     "uniqueDevices": 2302,
     "deviceTypes": {
@@ -29,11 +29,23 @@
     }
   },
   "sessions": {
+    "s_u6x4iabn8wrmy31bg8g": {
+      "firstSeen": "2026-12-25T13:37:02.763Z",
+      "lastSeen": "2026-12-25T13:37:02.763Z",
+      "path": "/",
+      "status": "online",
+      "enters": 1,
+      "leaves": 0,
+      "deviceId": "d_6ha0oi9hjw7mw4qrex6",
+      "deviceType": "desktop",
+      "ipMasked": "156.203.175.xxx",
+      "lastEnterDate": "2026-12-25"
+    },
     "s_qgu4fam6pzimxw3pexa": {
       "firstSeen": "2026-12-20T17:09:29.346Z",
       "lastSeen": "2026-12-20T17:09:29.346Z",
       "path": "/",
-      "status": "online",
+      "status": "left",
       "enters": 1,
       "leaves": 0,
       "deviceId": "d_f8l69orex0cmw88hoxk",
@@ -45,52 +57,22 @@
       "firstSeen": "2026-12-20T17:09:28.570Z",
       "lastSeen": "2026-12-20T17:09:28.570Z",
       "path": "/",
-      "status": "online",
+      "status": "left",
       "enters": 1,
       "leaves": 0,
       "deviceId": "d_k0gi2i6o0dmxw3pdqr",
       "deviceType": "android",
       "ipMasked": "197.199.183.xxx",
       "lastEnterDate": "2026-12-20"
-    },
-    "s_324yagz6zttmxsh2l2l": {
-      "firstSeen": "2026-12-18T04:12:34.748Z",
-      "lastSeen": "2026-12-18T04:13:33.098Z",
-      "path": "/",
-      "status": "left",
-      "enters": 1,
-      "leaves": 3,
-      "deviceId": "d_9u8vm1uag34mvgkeeg3",
-      "deviceType": "ipad",
-      "ipMasked": "156.203.150.xxx",
-      "lastEnterDate": "2026-12-18"
-    },
-    "s_cnblo0fq32mmxq1grxg": {
-      "firstSeen": "2026-12-16T11:20:11.338Z",
-      "lastSeen": "2026-12-16T11:20:17.510Z",
-      "path": "/",
-      "status": "left",
-      "enters": 1,
-      "leaves": 1,
-      "deviceId": "d_anp0b7efftqmxq1gs0u",
-      "deviceType": "desktop",
-      "ipMasked": "185.244.152.xxx",
-      "lastEnterDate": "2026-12-16"
-    },
-    "s_2ksh2tg6lsrmxp5iufw": {
-      "firstSeen": "2026-12-15T20:25:59.501Z",
-      "lastSeen": "2026-12-15T20:26:16.387Z",
-      "path": "/",
-      "status": "left",
-      "enters": 1,
-      "leaves": 1,
-      "deviceId": "d_9u8vm1uag34mvgkeeg3",
-      "deviceType": "ipad",
-      "ipMasked": "156.160.90.xxx",
-      "lastEnterDate": "2026-12-15"
     }
   },
   "recent": [
+    {
+      "type": "enter",
+      "sessionId": "s_u6x4iabn…",
+      "path": "/",
+      "at": "2026-12-25T13:37:02.763Z"
+    },
     {
       "type": "enter",
       "sessionId": "s_qgu4fam6…",
@@ -564,15 +546,15 @@
       "sessionId": "s_eyygkg4m…",
       "path": "/",
       "at": "2026-11-13T03:44:02.612Z"
-    },
-    {
-      "type": "enter",
-      "sessionId": "s_daz049ir…",
-      "path": "/",
-      "at": "2026-11-13T03:43:54.215Z"
     }
   ],
   "devices": {
+    "d_6ha0oi9hjw7mw4qrex6": {
+      "firstSeen": "2026-11-06T08:57:38.760Z",
+      "lastSeen": "2026-12-25T13:37:02.763Z",
+      "type": "desktop",
+      "ipMasked": "156.203.175.xxx"
+    },
     "d_f8l69orex0cmw88hoxk": {
       "firstSeen": "2026-12-20T17:09:29.346Z",
       "lastSeen": "2026-12-20T17:09:29.346Z",
@@ -589,12 +571,6 @@
       "firstSeen": "2026-10-20T10:53:05.816Z",
       "lastSeen": "2026-12-18T04:13:33.098Z",
       "type": "ipad",
-      "ipMasked": "156.203.150.xxx"
-    },
-    "d_6ha0oi9hjw7mw4qrex6": {
-      "firstSeen": "2026-11-06T08:57:38.760Z",
-      "lastSeen": "2026-12-18T04:12:34.748Z",
-      "type": "desktop",
       "ipMasked": "156.203.150.xxx"
     },
     "d_anp0b7efftqmxq1gs0u": {
