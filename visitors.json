@@ -1,10 +1,10 @@
 {
   "stats": {
     "totalEnters": 3506,
-    "totalLeaves": 1246,
+    "totalLeaves": 1247,
     "uniqueSessions": 3483,
     "todayEnters": 2,
-    "todayLeaves": 0,
+    "todayLeaves": 1,
     "todayDate": "2026-12-26",
     "accountsTotal": 0,
     "uniqueDevices": 2305,
@@ -29,6 +29,18 @@
     }
   },
   "sessions": {
+    "s_64ofxth4imfmy4mk33t": {
+      "firstSeen": "2026-12-26T16:19:26.004Z",
+      "lastSeen": "2026-12-26T16:19:47.258Z",
+      "path": "/",
+      "status": "left",
+      "enters": 1,
+      "leaves": 1,
+      "deviceId": "d_p8fkl17l4hlmy4mk3hb",
+      "deviceType": "android",
+      "ipMasked": "196.159.7.xxx",
+      "lastEnterDate": "2026-12-26"
+    },
     "s_taxh1r6x2e8my4mk6v5": {
       "firstSeen": "2026-12-26T16:19:28.191Z",
       "lastSeen": "2026-12-26T16:19:28.191Z",
@@ -39,18 +51,6 @@
       "deviceId": "d_jed09ireypmy4mk6v6",
       "deviceType": "android",
       "ipMasked": "74.125.210.xxx",
-      "lastEnterDate": "2026-12-26"
-    },
-    "s_64ofxth4imfmy4mk33t": {
-      "firstSeen": "2026-12-26T16:19:26.004Z",
-      "lastSeen": "2026-12-26T16:19:26.326Z",
-      "path": "/",
-      "status": "online",
-      "enters": 1,
-      "leaves": 0,
-      "deviceId": "d_p8fkl17l4hlmy4mk3hb",
-      "deviceType": "android",
-      "ipMasked": "196.159.7.xxx",
       "lastEnterDate": "2026-12-26"
     },
     "s_u6x4iabn8wrmy31bg8g": {
@@ -91,6 +91,12 @@
     }
   },
   "recent": [
+    {
+      "type": "leave",
+      "sessionId": "s_64ofxth4…",
+      "path": "/",
+      "at": "2026-12-26T16:19:47.258Z"
+    },
     {
       "type": "enter",
       "sessionId": "s_taxh1r6x…",
@@ -564,26 +570,20 @@
       "sessionId": "s_pgje4t9k…",
       "path": "/",
       "at": "2026-11-13T03:44:20.410Z"
-    },
-    {
-      "type": "enter",
-      "sessionId": "s_nquua6d9…",
-      "path": "/",
-      "at": "2026-11-13T03:44:11.788Z"
     }
   ],
   "devices": {
+    "d_p8fkl17l4hlmy4mk3hb": {
+      "firstSeen": "2026-12-26T16:19:26.326Z",
+      "lastSeen": "2026-12-26T16:19:47.258Z",
+      "type": "android",
+      "ipMasked": "196.159.7.xxx"
+    },
     "d_jed09ireypmy4mk6v6": {
       "firstSeen": "2026-12-26T16:19:28.191Z",
       "lastSeen": "2026-12-26T16:19:28.191Z",
       "type": "android",
       "ipMasked": "74.125.210.xxx"
-    },
-    "d_p8fkl17l4hlmy4mk3hb": {
-      "firstSeen": "2026-12-26T16:19:26.326Z",
-      "lastSeen": "2026-12-26T16:19:26.326Z",
-      "type": "android",
-      "ipMasked": "196.159.7.xxx"
     },
     "d_jcwg80lih1my4mk33t": {
       "firstSeen": "2026-12-26T16:19:26.004Z",
