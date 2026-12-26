@@ -1,9 +1,9 @@
 {
   "stats": {
-    "totalEnters": 3511,
+    "totalEnters": 3512,
     "totalLeaves": 1256,
-    "uniqueSessions": 3488,
-    "todayEnters": 7,
+    "uniqueSessions": 3489,
+    "todayEnters": 8,
     "todayLeaves": 10,
     "todayDate": "2026-12-26",
     "accountsTotal": 0,
@@ -29,6 +29,18 @@
     }
   },
   "sessions": {
+    "s_7lzoovl9darmy4q4t8t": {
+      "firstSeen": "2026-12-26T17:59:28.771Z",
+      "lastSeen": "2026-12-26T17:59:28.771Z",
+      "path": "/",
+      "status": "online",
+      "enters": 1,
+      "leaves": 0,
+      "deviceId": "d_ski4rllupanmy4pz95s",
+      "deviceType": "android",
+      "ipMasked": "156.217.234.xxx",
+      "lastEnterDate": "2026-12-26"
+    },
     "s_0rro1xxamnsqmy4pz7nm": {
       "firstSeen": "2026-12-26T17:55:07.998Z",
       "lastSeen": "2026-12-26T17:59:26.525Z",
@@ -151,6 +163,12 @@
     }
   },
   "recent": [
+    {
+      "type": "enter",
+      "sessionId": "s_7lzoovl9…",
+      "path": "/",
+      "at": "2026-12-26T17:59:28.771Z"
+    },
     {
       "type": "leave",
       "sessionId": "s_0rro1xxa…",
@@ -624,15 +642,15 @@
       "sessionId": "s_xmo28bbs…",
       "path": "/",
       "at": "2026-11-13T09:49:49.071Z"
-    },
-    {
-      "type": "leave",
-      "sessionId": "s_mqamhof5…",
-      "path": "/",
-      "at": "2026-11-13T09:42:52.614Z"
     }
   ],
   "devices": {
+    "d_ski4rllupanmy4pz95s": {
+      "firstSeen": "2026-12-26T17:55:09.724Z",
+      "lastSeen": "2026-12-26T17:59:28.771Z",
+      "type": "android",
+      "ipMasked": "156.217.234.xxx"
+    },
     "d_aqeedrfrwmmy4px2j2": {
       "firstSeen": "2026-12-26T17:53:42.330Z",
       "lastSeen": "2026-12-26T17:59:26.525Z",
@@ -642,12 +660,6 @@
     "d_ld5y6w0r1nmy4pz9iu": {
       "firstSeen": "2026-12-26T17:55:35.978Z",
       "lastSeen": "2026-12-26T17:55:35.978Z",
-      "type": "android",
-      "ipMasked": "156.217.234.xxx"
-    },
-    "d_ski4rllupanmy4pz95s": {
-      "firstSeen": "2026-12-26T17:55:09.724Z",
-      "lastSeen": "2026-12-26T17:55:09.724Z",
       "type": "android",
       "ipMasked": "156.217.234.xxx"
     },
